@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#080b12">
-<meta name="description" content="SpikeSignal — premium trading indicators and tools for MetaTrader 5.">
-<title>SpikeSignal | Trading Tools</title>
+<meta name="description" content="Spikes Signal — premium trading indicators and tools for MetaTrader 5.">
+<title>Spikes Signal | Trading Tools</title>
 <style>
 :root{--bg:#080b12;--panel:#111724;--panel2:#0d1320;--text:#f4f7fb;--muted:#9aa8ba;--red:#ff4058;--gold:#f4bd61;--line:rgba(255,255,255,.09);--green:#5ee0a0}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,rgba(255,64,88,.14),transparent 34%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6}
@@ -162,16 +162,50 @@ body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;bac
 @media(max-width:800px){.support-grid{grid-template-columns:1fr}}
 @media(max-width:800px){.hero{grid-template-columns:1fr;padding:65px 0 45px}.visual{min-height:290px}.cards{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.band{align-items:flex-start;flex-direction:column}.promo-strip{font-size:11px;padding:8px 12px;gap:4px}.promo-strip .sep{display:none}.card.wide{grid-template-columns:1fr;padding:22px}.acct{grid-template-columns:1fr}.specs{grid-template-columns:1fr 1fr}.navlinks{display:none}.bgrid{grid-template-columns:1fr}.counters{grid-template-columns:1fr 1fr}.tk-clock{display:none}.float-promo{display:none}.tg-float span{display:none}.tg-float{padding:14px 16px}}
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<style>
+/* ===== Christmas sale theme ===== */
+.xm-only{display:none}.xmas .xm-only{display:block}
+body.xmas{--red:#e3263f;--gold:#f7cc6b;background:radial-gradient(ellipse at 85% 0,#8c102855,transparent 42%),radial-gradient(ellipse at 0 30%,#0f6b4555,transparent 45%),#06140f}
+.xmas header{background:#06140fe6}
+.xmas .card,.xmas .mk-panel{background:linear-gradient(160deg,#10281f,#0a1713);border-color:#f7cc6b33}
+.xmas h1,.xmas .section-head h2,.xmas .wide h3{font-family:'Playfair Display',Georgia,serif;letter-spacing:-.01em}
+.xmas .promo-strip{background:repeating-linear-gradient(135deg,#a3132b 0 22px,#8c0f24 22px 44px)}
+.xm-lights{height:22px;border-top:2px solid #2f6b4f;justify-content:space-around;overflow:hidden}
+.xmas .xm-lights{display:flex}
+.xm-lights i{width:9px;height:14px;border-radius:50%;background:var(--c);box-shadow:0 0 12px 3px var(--c);animation:xmglow 1.8s ease-in-out infinite alternate}
+.xm-lights i:nth-child(4n+1){--c:#ff4058}.xm-lights i:nth-child(4n+2){--c:#f7cc6b;animation-delay:.5s}.xm-lights i:nth-child(4n+3){--c:#4be39a;animation-delay:1s}.xm-lights i:nth-child(4n){--c:#69b7ff;animation-delay:1.4s}
+@keyframes xmglow{to{opacity:.35}}
+#xmSnow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:14}
+.xm-hero{position:relative;margin-top:34px;padding:42px 22px 34px;text-align:center;border-radius:22px;border:2px solid var(--gold);background:radial-gradient(circle at 50% 0,#c51d37,#6d0b1d 75%);box-shadow:0 24px 70px #000a}
+.xm-hero:before{content:"🎄";position:absolute;left:5%;bottom:14px;font-size:56px}.xm-hero:after{content:"🎁";position:absolute;right:5%;bottom:14px;font-size:50px}
+.xm-hero h2{font:900 clamp(38px,8vw,76px)/1.05 'Playfair Display',Georgia,serif;margin:0;color:#fff3d1}
+.xm-hero p{margin:10px auto 20px;max-width:560px}
+.xm-time{display:flex;justify-content:center;gap:10px;margin-bottom:22px}
+.xm-time span{min-width:66px;padding:8px;border-radius:12px;background:#fff8e7;color:#7a0c1f;font-size:11px;font-weight:800}
+.xm-time b{display:block;font-size:26px;font-variant-numeric:tabular-nums}
+.xm-hero .btn{background:var(--gold);color:#2b1700}
+.xm-was{color:var(--muted);-webkit-text-fill-color:var(--muted);font-size:.6em;margin-right:8px}
+.xm-off{display:table;margin:0 0 6px;padding:3px 12px;border-radius:99px;background:#e3263f;color:#fff;font-weight:900;font-size:12px}
+@media(max-width:800px){.xm-hero{padding-bottom:88px}.xm-time span{min-width:58px}}
+</style>
 </head>
 <body>
 <header><div class="wrap nav">
-  <a class="brand" href="#"><span class="mark">S</span><span>SPIKE<span style="color:var(--red)">SIGNAL</span></span></a>
+  <a class="brand" href="#"><span class="mark">S</span><span>SPIKES <span style="color:var(--red)">SIGNAL</span></span></a>
   <nav class="navlinks"><a href="#markets">Markets</a><a href="#products">Products</a><a href="#vip">VIP Membership</a><a href="#account">Account Management</a><a href="#how">How to Buy</a><a href="#about">About</a></nav>
   <a class="btn" href="https://t.me/Tanishq_707" target="_blank" rel="noopener">Contact Sales ↗</a>
 </div></header>
+<div class="xm-only xm-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <div class="promo-strip"><span>🎟️ Have a coupon? <b>Enter it at checkout</b> for a discount on any trading tool</span><span class="sep">|</span><span>⚡ Download link delivered <b>within 1 minute</b> of payment confirmation</span></div>
 <div class="ticker"><div class="ticker-track"><span class="tk">BOOM 1000 <i class="g">DERIV</i></span><span class="tk">BOOM 900 <i class="g">DERIV</i></span><span class="tk">BOOM 600 <i class="g">DERIV</i></span><span class="tk">BOOM 500 <i class="g">DERIV</i></span><span class="tk">BOOM 300 <i class="g">DERIV</i></span><span class="tk">CRASH 1000 <i class="g">DERIV</i></span><span class="tk">CRASH 900 <i class="g">DERIV</i></span><span class="tk">CRASH 600 <i class="g">DERIV</i></span><span class="tk">CRASH 500 <i class="g">DERIV</i></span><span class="tk">CRASH 300 <i class="g">DERIV</i></span><span class="tk">GAINX 1200 <i class="">WELTRADE</i></span><span class="tk">GAINX 999 <i class="">WELTRADE</i></span><span class="tk">GAINX 800 <i class="">WELTRADE</i></span><span class="tk">GAINX 600 <i class="">WELTRADE</i></span><span class="tk">GAINX 400 <i class="">WELTRADE</i></span><span class="tk">PAINX 1200 <i class="">WELTRADE</i></span><span class="tk">PAINX 999 <i class="">WELTRADE</i></span><span class="tk">PAINX 800 <i class="">WELTRADE</i></span><span class="tk">PAINX 600 <i class="">WELTRADE</i></span><span class="tk">PAINX 400 <i class="">WELTRADE</i></span><span class="tk">XAUUSD <i class="">DERIV · WELTRADE</i></span><span class="tk">ALL FOREX PAIRS <i class="">DERIV · WELTRADE</i></span><span class="tk">ALL VOLATILITY <i class="g">DERIV</i></span><span class="tk">BOOM 1000 <i class="g">DERIV</i></span><span class="tk">BOOM 900 <i class="g">DERIV</i></span><span class="tk">BOOM 600 <i class="g">DERIV</i></span><span class="tk">BOOM 500 <i class="g">DERIV</i></span><span class="tk">BOOM 300 <i class="g">DERIV</i></span><span class="tk">CRASH 1000 <i class="g">DERIV</i></span><span class="tk">CRASH 900 <i class="g">DERIV</i></span><span class="tk">CRASH 600 <i class="g">DERIV</i></span><span class="tk">CRASH 500 <i class="g">DERIV</i></span><span class="tk">CRASH 300 <i class="g">DERIV</i></span><span class="tk">GAINX 1200 <i class="">WELTRADE</i></span><span class="tk">GAINX 999 <i class="">WELTRADE</i></span><span class="tk">GAINX 800 <i class="">WELTRADE</i></span><span class="tk">GAINX 600 <i class="">WELTRADE</i></span><span class="tk">GAINX 400 <i class="">WELTRADE</i></span><span class="tk">PAINX 1200 <i class="">WELTRADE</i></span><span class="tk">PAINX 999 <i class="">WELTRADE</i></span><span class="tk">PAINX 800 <i class="">WELTRADE</i></span><span class="tk">PAINX 600 <i class="">WELTRADE</i></span><span class="tk">PAINX 400 <i class="">WELTRADE</i></span><span class="tk">XAUUSD <i class="">DERIV · WELTRADE</i></span><span class="tk">ALL FOREX PAIRS <i class="">DERIV · WELTRADE</i></span><span class="tk">ALL VOLATILITY <i class="g">DERIV</i></span></div><div class="tk-clock"><span class="dot"></span><span id="liveClock">--:--:--</span></div></div>
 <main>
+<div class="wrap"><div class="xm-only xm-hero">
+  <h2>Christmas Sale: 50% Off</h2>
+  <p>Every Spikes Signal indicator and Expert Advisor at half price. Offer ends 31 December 2026 at midnight IST.</p>
+  <div class="xm-time"><span><b id="xmD">0</b>Days</span><span><b id="xmH">0</b>Hours</span><span><b id="xmM">0</b>Mins</span><span><b id="xmS">0</b>Secs</span></div>
+  <a class="btn" href="#products">Shop the Christmas sale</a>
+</div></div>
 <div class="wrap hero">
   <div>
     <div class="newpill"><b>MT5</b> Deriv &amp; Weltrade tools</div>
@@ -319,12 +353,12 @@ body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;bac
     <div class="step"><div class="num">03 / GET ACCESS</div><h3>Instant download link</h3><p>As soon as your payment is confirmed, your download link and setup instructions are sent to you within 1 minute — on Telegram and to the Gmail address provided at checkout.</p></div>
   </div>
 </div></section>
-<section id="about"><div class="wrap"><div class="band"><div><div class="eyebrow">Official community</div><h2>Stay connected with SpikeSignal</h2><p>Get channel updates and contact the team for product support.</p></div><a class="btn" href="https://t.me/spikessignal" target="_blank" rel="noopener">Join Official Channel ↗</a></div>
+<section id="about"><div class="wrap"><div class="band"><div><div class="eyebrow">Official community</div><h2>Stay connected with Spikes Signal</h2><p>Get channel updates and contact the team for product support.</p></div><a class="btn" href="https://t.me/spikessignal" target="_blank" rel="noopener">Join Official Channel ↗</a></div>
   <div class="support-grid">
     <a class="support-card tg" href="https://t.me/Tanishq_707" target="_blank" rel="noopener"><div class="si">✈</div><div><b>Telegram Support</b><span>@Tanishq_707 · Tap to chat</span></div></a>
   </div></div></section>
 </main>
-<footer><div class="wrap"><div class="foot"><a class="brand" href="#"><span class="mark">S</span><span>SPIKE<span style="color:var(--red)">SIGNAL</span></span></a><span>© 2026 SpikeSignal. All rights reserved.</span><span><a href="https://t.me/Tanishq_707" target="_blank" rel="noopener">Telegram @Tanishq_707</a></span></div><p class="disclaimer">Risk Disclaimer: Trading involves substantial risk and may not be suitable for every investor. Indicators and automated tools are software aids, not guarantees of performance or profit. Past results do not guarantee future outcomes. Always test tools on a demo account, understand the risks and trade responsibly.</p></div></footer>
+<footer><div class="wrap"><div class="foot"><a class="brand" href="#"><span class="mark">S</span><span>SPIKES <span style="color:var(--red)">SIGNAL</span></span></a><span>© 2026 Spikes Signal. All rights reserved.</span><span><a href="https://t.me/Tanishq_707" target="_blank" rel="noopener">Telegram @Tanishq_707</a></span></div><p class="disclaimer">Risk Disclaimer: Trading involves substantial risk and may not be suitable for every investor. Indicators and automated tools are software aids, not guarantees of performance or profit. Past results do not guarantee future outcomes. Always test tools on a demo account, understand the risks and trade responsibly.</p></div></footer>
 
 <div class="payment-overlay" id="paymentOverlay" role="dialog" aria-modal="true" aria-labelledby="paymentTitle">
   <div class="payment-box">
@@ -380,16 +414,22 @@ const METHODS = {
 function unit(){ const n = document.getElementById("network"); return (METHODS[n ? n.value : "TRC20"]||{unit:"USDT"}).unit; }
 function isAuto(n){ return !!(METHODS[n] && METHODS[n].auto) && typeof createOrder === "function"; }
 function money(n){ return "$" + (Math.round(n*100)/100).toString(); }
-function finalAmount(){ return Math.round(selectedAmount*(100-appliedPct))/100; }
+// ===== Christmas sale settings: change the end date or percentage here =====
+const XMAS_END = new Date("2027-01-01T00:00:00+05:30").getTime();
+const XMAS_PCT = 50;
+function salePct(){ return Date.now() < XMAS_END && !/^VIP/.test(selectedProduct) ? XMAS_PCT : 0; }
+function bestPct(){ return Math.max(salePct(), appliedPct); }
+function discountName(){ return salePct() >= appliedPct ? "Christmas sale" : "Coupon " + appliedCoupon; }
+function finalAmount(){ return Math.round(selectedAmount*(100-bestPct()))/100; }
 function refreshSummary(){
   const total = finalAmount();
   const ppl = document.getElementById("ppLink"); if(ppl) ppl.href = "https://paypal.me/Tanishq707/" + total;
   document.getElementById("sumPrice").textContent = money(selectedAmount);
   document.getElementById("sumTotal").textContent = money(total) + " " + unit();
   const row = document.getElementById("sumDiscRow");
-  if(appliedPct){
+  if(bestPct()){
     row.style.display = "flex";
-    document.getElementById("sumDiscLabel").textContent = "Coupon " + appliedCoupon + " (" + appliedPct + "% off)";
+    document.getElementById("sumDiscLabel").textContent = discountName() + " (" + bestPct() + "% off)";
     document.getElementById("sumDisc").textContent = "-" + money(selectedAmount-total);
     document.getElementById("checkoutAmount").innerHTML = '<s style="opacity:.55">' + money(selectedAmount) + '</s> ' + money(total) + " " + unit();
   } else {
@@ -403,7 +443,7 @@ function applyCoupon(){
   if(!code){ appliedCoupon=null; appliedPct=0; msg.className="coupon-msg"; msg.textContent=""; refreshSummary(); return; }
   if(Object.prototype.hasOwnProperty.call(coupons, code)){
     appliedCoupon = code; appliedPct = coupons[code];
-    msg.className = "coupon-msg ok"; msg.textContent = "Coupon applied: " + appliedPct + "% off!";
+    msg.className = "coupon-msg ok"; msg.textContent = appliedPct > salePct() ? "Coupon applied: " + appliedPct + "% off!" : "The Christmas sale already gives you " + salePct() + "% off. Coupons don't stack.";
   } else {
     appliedCoupon = null; appliedPct = 0;
     msg.className = "coupon-msg err"; msg.textContent = "Invalid coupon code.";
@@ -476,11 +516,11 @@ function submitPaymentRequest(){
   if(document.getElementById("couponCode").value.trim() && !appliedCoupon){ alert("Your coupon code is invalid. Fix or clear it to continue."); return; }
   const payAmount = finalAmount();
   const orderId = "SS-" + Date.now().toString(36).toUpperCase();
-  const subject = encodeURIComponent("SpikeSignal payment verification request " + orderId);
+  const subject = encodeURIComponent("Spikes Signal payment verification request " + orderId);
   const body = encodeURIComponent(
     "Order ID: " + orderId + "\nProduct: " + selectedProduct +
     "\nPrice: " + selectedAmount + " " + unit() +
-    (appliedPct ? "\nCoupon: " + appliedCoupon + " (" + appliedPct + "% off)" : "") +
+    (bestPct() ? "\nDiscount: " + discountName() + " (" + bestPct() + "% off)" : "") +
     "\nAmount to pay: " + payAmount + " " + unit() + "\nPayment method: " + METHODS[network].name +
     "\nCustomer Gmail: " + email + "\nTransaction / order ID: " + tx +
     "\n" + ({BINANCE:"Binance Pay ID: ",PAYPAL:"PayPal: "}[network] || "Receiving wallet: ") + wallets[network] +
@@ -524,6 +564,47 @@ document.getElementById("paymentOverlay").addEventListener("click",e=>{
     function f(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/1200,1);n.textContent=pre+Math.round(to*(1-Math.pow(1-p,3)))+suf;if(p<1)requestAnimationFrame(f)}
     requestAnimationFrame(f);
   }
+})();
+</script>
+<script>
+(function(){
+  if(Date.now() >= XMAS_END) return; // after the offer, the normal site returns
+  document.body.classList.add("xmas");
+  document.querySelectorAll("#products .price").forEach(function(el){
+    var btn=el.parentElement.querySelector("button[onclick^='openCheckout']"); if(!btn) return;
+    var full=+btn.getAttribute("onclick").match(/(\d+)\)/)[1], unitText=el.querySelector("small").outerHTML, old=el.innerHTML;
+    el.innerHTML='<s class="xm-was">$'+full+'</s>$'+(full*(100-XMAS_PCT)/100)+' '+unitText;
+    el.insertAdjacentHTML("beforebegin",'<span class="xm-off">🎄 '+XMAS_PCT+'% off</span>');
+    el.dataset.old=old;
+  });
+  var strip=document.querySelector(".promo-strip"), fp=document.getElementById("floatPromo");
+  var oldStrip=strip.innerHTML, oldFp=fp.innerHTML;
+  strip.innerHTML='<span>🎅 <b>Christmas Sale:</b> 50% off all indicators and EAs</span><span class="sep">|</span><span>Discount applied automatically at checkout</span>';
+  fp.innerHTML='<button class="x" onclick="this.parentElement.remove()" aria-label="Dismiss">×</button>🎁 <b>50% off for Christmas</b><br>All indicators and EAs.<br><a href="#products">Shop now</a>';
+
+  var cv=document.createElement("canvas"); cv.id="xmSnow"; cv.setAttribute("aria-hidden","true"); document.body.appendChild(cv);
+  var cx=cv.getContext("2d"), flakes=[];
+  function size(){cv.width=innerWidth;cv.height=innerHeight}
+  size(); addEventListener("resize",size);
+  for(var i=0;i<(innerWidth<700?45:90);i++) flakes.push({x:Math.random(),y:Math.random(),r:Math.random()*2.5+1.5,v:Math.random()*.0009+.0004});
+  function snow(t){
+    cx.clearRect(0,0,cv.width,cv.height); cx.fillStyle="rgba(255,255,255,.85)";
+    flakes.forEach(function(f){f.y=(f.y+f.v)%1;cx.beginPath();cx.arc(f.x*cv.width+Math.sin(t/1400+f.r*9)*14,f.y*cv.height,f.r,0,7);cx.fill()});
+    if(cv.isConnected) requestAnimationFrame(snow);
+  }
+  requestAnimationFrame(snow);
+
+  var timer=setInterval(tick,1000);
+  function tick(){
+    var s=Math.max(0,Math.floor((XMAS_END-Date.now())/1000));
+    [["xmD",s/86400],["xmH",s/3600%24],["xmM",s/60%60],["xmS",s%60]].forEach(function(a){document.getElementById(a[0]).textContent=Math.floor(a[1])});
+    if(s) return;
+    clearInterval(timer); document.body.classList.remove("xmas"); cv.remove();
+    strip.innerHTML=oldStrip; if(fp.isConnected) fp.innerHTML=oldFp;
+    document.querySelectorAll("[data-old]").forEach(function(el){el.innerHTML=el.dataset.old;el.previousElementSibling.remove()});
+    refreshSummary();
+  }
+  tick();
 })();
 </script>
 <div class="image-lightbox" id="imageLightbox" role="dialog" aria-modal="true" aria-label="Full-size product screenshot" onclick="closeImageViewer()">
